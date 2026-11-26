@@ -1,0 +1,6 @@
+.page { padding: 20; }
+.heading { font-size: 22; font-weight: bold; margin-bottom: 16; }
+.task-card { padding: 12; margin-bottom: 10; border-radius: 8; background-color: #f1f5f9; }
+.completed { text-decoration: line-through; color: #64748b; }
+.primary-button { margin-top: 18; background-color: #2563eb; color: white; }
+.platform-note { color: #2563eb; margin-bottom: 10; }

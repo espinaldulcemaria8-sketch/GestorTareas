@@ -1,0 +1,20 @@
+<ActionBar title="Mis tareas"></ActionBar>
+<ScrollView>
+  <StackLayout class="page">
+    <Label text="Organiza tus actividades" class="heading"></Label>
+    <Label [text]="platformMessage" class="platform-note" *ngIf="platformMessage"></Label>
+
+    <StackLayout class="task-card" *ngFor="let task of tasks">
+      <GridLayout columns="*, auto" rows="auto">
+        <Label col="0" [text]="task.title"
+               [class.completed]="task.completed"></Label>
+        <Button col="1"
+                [text]="task.completed ? 'Pendiente' : 'Completar'"
+                (tap)="toggleTask(task.id)"></Button>
+      </GridLayout>
+    </StackLayout>
+
+    <Button text="Agregar tarea" class="primary-button"
+            [nsRouterLink]="['/tasks/new']"></Button>
+  </StackLayout>
+</ScrollView>

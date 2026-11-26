@@ -1,0 +1,6 @@
+<ActionBar title="Nueva tarea"></ActionBar>
+<StackLayout class="page">
+  <Label text="Nombre de la tarea" class="heading"></Label>
+  <TextField hint="Ej. Estudiar Angular" [(ngModel)]="title"></TextField>
+  <Button text="Guardar tarea" class="primary-button" (tap)="save()"></Button>
+</StackLayout>

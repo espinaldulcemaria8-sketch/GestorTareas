@@ -1,3 +1,4 @@
+
 <RadSideDrawer [drawerTransition]="sideDrawerTransition">
   <GridLayout tkDrawerContent rows="auto, *" class="nt-drawer__content">
     <StackLayout row="0" class="nt-drawer__header">
@@ -8,6 +9,7 @@
 
     <ScrollView row="1" class="nt-drawer__body">
       <StackLayout>
+
         <GridLayout
           columns="auto, *"
           class="nt-drawer__list-item"
@@ -48,6 +50,17 @@
           <Label col="1" text="Featured" class="p-r-10"></Label>
         </GridLayout>
 
+        <!-- NUEVA FUNCIONALIDAD: TAREAS -->
+        <GridLayout
+          columns="auto, *"
+          class="nt-drawer__list-item"
+          [class.-selected]="isComponentSelected('/tasks')"
+          (tap)="onNavItemTap('/tasks')"
+        >
+          <Label col="0" text="&#xf0ae;" class="nt-icon fas"></Label>
+          <Label col="1" text="Tareas" class="p-r-10"></Label>
+        </GridLayout>
+
         <StackLayout class="hr"></StackLayout>
 
         <GridLayout
@@ -59,6 +72,7 @@
           <Label col="0" text="&#xf013;" class="nt-icon fas"></Label>
           <Label col="1" text="Settings" class="p-r-10"></Label>
         </GridLayout>
+
       </StackLayout>
     </ScrollView>
   </GridLayout>
